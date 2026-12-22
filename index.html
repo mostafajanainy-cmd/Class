@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WOW Class</title>
+<meta name="claude:search" content="Working toolkit for teachers of Quran, Arabic and Islamic Studies in English. Teachers type a word list and play it as balloons, memory match or a spinning wheel, run a timed lesson, make tracing and matching worksheets, write parent updates and pull starter cards. Yellow, petrol and coral. Also a classroom game maker.">
+<meta name="description" content="Free class games, a lesson timer and worksheets for teachers of Quran, Arabic and Islamic Studies in English.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="in"><a class="logo" href="#home">WOW Class</a><nav id="nav" aria-label="Tools"><a href="#games">Games</a><a href="#maker">Make a game</a><a href="#lesson">Lesson timer</a><a href="#sheets">Worksheets</a><a href="#parents">Parents</a><a href="#starters">Starters</a></nav></div></header>
+<main>
+<div data-v="home"><section class="band sun"><div class="in split"><div class="stack"><h1>Type your words once. Get three class games.</h1><p style="font-size:18px">For teachers of Quran, Arabic and Islamic Studies in English. Share your screen, or send the student a link.</p><div class="row"><a class="btn go" href="#maker">Make a game</a><a class="btn" href="#games">Play a ready game</a></div></div><div class="lap" id="g0"></div></div></section>
+<section class="band"><div class="in"><div class="head"><h2>Everything for one good lesson</h2></div><div class="tools"><a href="#games"><h3>Ready games</h3><span>Letters, family, wudu, Al-Fatihah words</span></a><a href="#maker"><h3>Make a game</h3><span>Your words, your student’s level</span></a><a href="#lesson"><h3>Lesson timer</h3><span>Stages, minutes and what to say</span></a><a href="#sheets"><h3>Worksheets</h3><span>Tracing, matching, Quran week</span></a><a href="#parents"><h3>Parent updates</h3><span>A kind message in clear English</span></a><a href="#starters"><h3>Starters</h3><span>Win the first three minutes</span></a></div></div></section>
+<section class="band join"><div class="in stack"><h2>Tell us what to build next</h2><p>All tools are free while we’re starting out. Your games and plans are saved in this browser only.</p><p id="join"></p></div></section></div>
+
+<section data-v="games" class="band" hidden><div class="in split top"><div><div class="head"><h2>Ready games</h2><p>Pick a set, then choose how to play it.</p></div><div class="list" id="decks"></div></div><div class="lap" id="g1"></div></div></section>
+
+<section data-v="maker" class="band" hidden><div class="in split top"><form id="mf"><div class="head" style="margin:0"><h2>Make a game</h2><p>Add at least four words. Arabic on one side, English on the other.</p></div><label>Game name<input id="mt" maxlength="40" value="Animals"></label><div id="pairs"></div><div class="row"><button type="button" id="add">Add a word</button><button class="go">Save and get link</button></div><p id="me" role="status"></p><div class="out" id="mo" hidden><b>Link for your student</b><input id="ml" readonly aria-label="Student link"><div class="row"><button type="button" id="mc">Copy link</button><a class="btn" id="mw" target="_blank" rel="noopener">Send on WhatsApp</a></div></div></form><div class="lap" id="g2"></div></div></section>
+
+<section data-v="lesson" class="band" hidden><div class="in split top"><form id="lf"><div class="head" style="margin:0"><h2>Lesson timer</h2><p>Write your stages. The timer shows what to say and when to move on.</p></div><div class="stack" id="stages"></div><div class="row"><button type="button" id="ladd">Add a stage</button><button type="button" id="lreset">Back to the example</button></div></form><div class="lap"><div class="tabs" id="ltabs"></div><div class="clock"><div class="d t" id="lt" role="timer"></div><div class="prog"><i id="lp"></i></div><div class="d s" id="ls"></div><div class="row"><button class="go" id="lgo">Start</button><button id="lnext">Next stage</button><button id="lplus">Add 1 minute</button></div></div></div></div></section>
+
+<section data-v="sheets" class="band soft" hidden><div class="in split top"><form id="sf" class="noprint"><div class="head" style="margin:0"><h2>Worksheets</h2><p>Choose a sheet, change the words, then print it or save it as a PDF.</p></div><label>Sheet<select id="sk"><option value="trace">Tracing</option><option value="match">Match the words</option><option value="week">My Quran week</option></select></label><label id="swl">Words to trace, separated by commas<input id="sw" value="ب، باب، بيت" dir="rtl" maxlength="80"></label><label id="sdl">Word set<select id="sd"></select></label><div class="row"><button type="button" class="go" id="sp">Print or save as PDF</button></div></form><div class="sheet" id="sheet"></div></div></section>
+
+<section data-v="parents" class="band" hidden><div class="in split top"><form id="pf"><div class="head" style="margin:0"><h2>Parent update</h2><p>Three choices, one clear message.</p></div><label>Student’s name<input id="pn" placeholder="Maryam" autocomplete="off" maxlength="40"></label><label>What went well<select id="pw"><option>read every letter clearly</option><option>recited with confidence</option><option>asked thoughtful questions</option><option>stayed focused for the whole lesson</option><option>remembered last week’s words</option></select></label><label>What to practise<select id="pp"><option>reading the worksheet aloud once</option><option>reviewing the last three ayahs</option><option>using the new words at dinner</option><option>showing you the steps of wudu</option></select></label><label>Extra note (optional)<textarea id="px" maxlength="300"></textarea></label></form><div class="msg"><p id="pm"></p><div class="row"><button id="pc">Copy message</button><a class="btn" id="pa" target="_blank" rel="noopener" style="border-color:#0c2f3a">Send on WhatsApp</a></div></div></div></section>
+
+<section data-v="starters" class="band red" hidden><div class="in split"><div class="stack"><h2>Win the first three minutes</h2><p>Pull a card, read it, begin. No preparation.</p><div><button id="pull">Pull another card</button></div></div><div class="card" id="card" role="status"></div></div></section>
+
+<section data-v="play" class="band sun" hidden><div class="in stack" style="max-width:900px"><h2 id="pt"></h2><div class="lap" id="g3"></div></div></section>
+</main>
+<footer class="band" style="padding-block:24px"><div class="in"><b>WOW Class</b><span>For teachers of Quran, Arabic and Islamic Studies in English.</span></div></footer>
+<script src="settings.js"></script><script src="content.js"></script><script src="app.js"></script>
+</body></html>
